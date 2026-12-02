@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-11-30T19:11:53Z",
+  "collected_at": "2026-12-02T02:27:51Z",
   "drafts": {
     "draft-ietf-lamps-cms-composite-kem": {
       "iesg_state": "RFC Ed Queue",
@@ -158,7 +158,7 @@
       "rev": "11",
       "rfc": null,
       "state": "active",
-      "updated_at": "2026-11-30",
+      "updated_at": "2026-12-01",
       "url": "https://datatracker.ietf.org/doc/draft-ietf-tls-mlkem/"
     }
   },
@@ -219,9 +219,9 @@
     },
     "openssl": {
       "date_source": "official",
-      "published_at": "2026-10-23",
-      "tag": "openssl-4.1.0",
-      "url": "https://github.com/openssl/openssl/releases/tag/openssl-4.1.0"
+      "published_at": "2026-12-01",
+      "tag": "openssl-4.1.1",
+      "url": "https://github.com/openssl/openssl/releases/tag/openssl-4.1.1"
     },
     "rustls": {
       "date_source": "official",

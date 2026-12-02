@@ -59,6 +59,18 @@
       "title": "draft-ietf-pquip-pqc-hsm-constrained: Datatracker state IESG Evaluation to RFC Ed Queue",
       "to": "RFC Ed Queue",
       "url": "https://datatracker.ietf.org/doc/draft-ietf-pquip-pqc-hsm-constrained/"
+    },
+    {
+      "date": "2026-12-01",
+      "detected_by": "machine",
+      "from": "openssl-4.1.0",
+      "id": "aaab4e65bc7b600c",
+      "kind": "release",
+      "subject_id": "openssl",
+      "subject_type": "implementation",
+      "title": "OpenSSL: new release openssl-4.1.1",
+      "to": "openssl-4.1.1",
+      "url": "https://github.com/openssl/openssl/releases/tag/openssl-4.1.1"
     }
   ],
   "schema_version": "1.0.0"
