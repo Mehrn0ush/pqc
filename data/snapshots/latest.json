@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-02T02:27:51Z",
+  "collected_at": "2026-12-03T07:18:38Z",
   "drafts": {
     "draft-ietf-lamps-cms-composite-kem": {
       "iesg_state": "RFC Ed Queue",
@@ -225,9 +225,9 @@
     },
     "rustls": {
       "date_source": "official",
-      "published_at": "2026-10-14",
-      "tag": "v/0.23.46",
-      "url": "https://github.com/rustls/rustls/releases/tag/v/0.23.46"
+      "published_at": "2026-12-02",
+      "tag": "v/0.23.47",
+      "url": "https://github.com/rustls/rustls/releases/tag/v/0.23.47"
     },
     "wolfssl": {
       "date_source": "official",

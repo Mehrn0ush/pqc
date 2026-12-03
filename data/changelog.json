@@ -71,6 +71,18 @@
       "title": "OpenSSL: new release openssl-4.1.1",
       "to": "openssl-4.1.1",
       "url": "https://github.com/openssl/openssl/releases/tag/openssl-4.1.1"
+    },
+    {
+      "date": "2026-12-02",
+      "detected_by": "machine",
+      "from": "v/0.23.46",
+      "id": "2f3bc3a0fd23f12b",
+      "kind": "release",
+      "subject_id": "rustls",
+      "subject_type": "implementation",
+      "title": "rustls: new release v/0.23.47",
+      "to": "v/0.23.47",
+      "url": "https://github.com/rustls/rustls/releases/tag/v/0.23.47"
     }
   ],
   "schema_version": "1.0.0"
