@@ -1,12 +1,12 @@
 {
-  "collected_at": "2026-12-03T07:18:38Z",
+  "collected_at": "2026-12-04T14:50:24Z",
   "drafts": {
     "draft-ietf-lamps-cms-composite-kem": {
       "iesg_state": "RFC Ed Queue",
       "rev": "04",
       "rfc": null,
       "state": "active",
-      "updated_at": "2026-10-16",
+      "updated_at": "2026-12-03",
       "url": "https://datatracker.ietf.org/doc/draft-ietf-lamps-cms-composite-kem/"
     },
     "draft-ietf-lamps-cms-composite-sigs": {
@@ -59,10 +59,10 @@
     },
     "draft-ietf-lamps-pq-composite-kem": {
       "iesg_state": "RFC Ed Queue",
-      "rev": "23",
+      "rev": "24",
       "rfc": null,
       "state": "active",
-      "updated_at": "2026-10-28",
+      "updated_at": "2026-12-04",
       "url": "https://datatracker.ietf.org/doc/draft-ietf-lamps-pq-composite-kem/"
     },
     "draft-ietf-lamps-pq-composite-sigs": {
@@ -225,9 +225,9 @@
     },
     "rustls": {
       "date_source": "official",
-      "published_at": "2026-12-02",
-      "tag": "v/0.23.47",
-      "url": "https://github.com/rustls/rustls/releases/tag/v/0.23.47"
+      "published_at": "2026-12-03",
+      "tag": "v/0.23.48",
+      "url": "https://github.com/rustls/rustls/releases/tag/v/0.23.48"
     },
     "wolfssl": {
       "date_source": "official",

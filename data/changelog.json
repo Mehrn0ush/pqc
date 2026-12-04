@@ -83,6 +83,30 @@
       "title": "rustls: new release v/0.23.47",
       "to": "v/0.23.47",
       "url": "https://github.com/rustls/rustls/releases/tag/v/0.23.47"
+    },
+    {
+      "date": "2026-12-03",
+      "detected_by": "machine",
+      "from": "v/0.23.47",
+      "id": "e2d88a5e220f6033",
+      "kind": "release",
+      "subject_id": "rustls",
+      "subject_type": "implementation",
+      "title": "rustls: new release v/0.23.48",
+      "to": "v/0.23.48",
+      "url": "https://github.com/rustls/rustls/releases/tag/v/0.23.48"
+    },
+    {
+      "date": "2026-12-04",
+      "detected_by": "machine",
+      "from": "23",
+      "id": "760e3731b25ef6e0",
+      "kind": "draft-revision",
+      "subject_id": "lamps-pq-composite-kem",
+      "subject_type": "standard",
+      "title": "draft-ietf-lamps-pq-composite-kem: revision -24 posted",
+      "to": "24",
+      "url": "https://datatracker.ietf.org/doc/draft-ietf-lamps-pq-composite-kem/"
     }
   ],
   "schema_version": "1.0.0"
