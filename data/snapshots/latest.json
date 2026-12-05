@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-04T14:50:24Z",
+  "collected_at": "2026-12-05T15:37:37Z",
   "drafts": {
     "draft-ietf-lamps-cms-composite-kem": {
       "iesg_state": "RFC Ed Queue",
@@ -126,7 +126,7 @@
       "rev": "00",
       "rfc": null,
       "state": "active",
-      "updated_at": "2026-11-06",
+      "updated_at": "2026-12-04",
       "url": "https://datatracker.ietf.org/doc/draft-ietf-tls-composite-mldsa/"
     },
     "draft-ietf-tls-ecdhe-mlkem": {
