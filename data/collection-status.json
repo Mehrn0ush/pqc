@@ -1,6 +1,6 @@
 {
   "error": "nss: redirect to disallowed location: https://source.firefox.dev/docs/security/nss/releases/index.html",
-  "failed_at": "2026-12-23T13:47:13Z",
+  "failed_at": "2026-12-24T13:51:57Z",
   "last_good_collected_at": "2026-12-06T15:39:14Z",
   "schema_version": "1.0.0",
   "status": "failed"
